@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.stat0s2p.envfileintellijplugin
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
